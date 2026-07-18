@@ -1,0 +1,9 @@
+[package]
+name = "bitfield-decode"
+version = "0.1.0"
+edition = "2021"
+authors = ["akovlevairin"]
+license = "MIT"
+description = "Decode an integer into named bitfield slices from a mask spec"
+
+[dependencies]
