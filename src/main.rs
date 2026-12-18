@@ -23,6 +23,10 @@ fn main() -> ExitCode {
 }
 
 fn run(args: &[String]) -> Result<(), u8> {
+    if args.is_empty() {
+        println!("{USAGE}");
+        return Ok(());
+    }
     if args.iter().any(|arg| arg == "--help" || arg == "-h") {
         println!("{USAGE}");
         return Ok(());
